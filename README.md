@@ -7,6 +7,30 @@
 > 加载屏、导航、Hero 标题、深度/遥测 HUD、3D 锚点标签、科研站监控、生物图鉴、科考任务、水母信息面板、
 > 设置面板等界面还没写。引擎侧的接口（`onFrame`、`registerAnchor`、store actions）已经就绪，UI 是纯增量工作。
 
+## 效果预览
+
+截图来自本地无头浏览器的软件渲染（SwiftShader），与真实显卡存在细微差异；UI 层尚未实现，因此截图中没有界面元素。
+
+![全景：科研站穹顶、水母群与上方光柱](docs/screenshots/hero.jpg)
+
+*全景 · 科研站穹顶、水母群与上方光柱*
+
+![近距：穹顶内部结构与舱段](docs/screenshots/station.jpg)
+
+*近距 · 穹顶内部结构、环形甲板与舱段*
+
+![水母花园与基地全景](docs/screenshots/codex.jpg)
+
+*生物图鉴视角 · 水母花园与基地全景*
+
+![潜航器探照灯扫过海床](docs/screenshots/missions.jpg)
+
+*科考任务视角 · 潜航器探照灯扫过海床与热泉*
+
+![深海夜间预设](docs/screenshots/night.jpg)
+
+*深海夜间光照预设*
+
 ## 快速开始
 
 ```bash
@@ -57,8 +81,9 @@ src/
       Manta.ts             蝠鲼
       Vents.ts             热泉与微生物席
       Reticle.ts           悬停准星
+docs/screenshots/         README 预览图
 tools/                    本地验证脚本（无头浏览器），未纳入版本库
-shots/                    验证截图，未纳入版本库
+shots/                    本地验证截图（原图），未纳入版本库
 ```
 
 ## 已实现的内容（引擎侧）
